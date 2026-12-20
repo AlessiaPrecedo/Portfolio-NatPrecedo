@@ -1,0 +1,32 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.15rem;
+  border: 1px solid rgba(213, 209, 122, 0.55);
+  border-radius: 999px;
+  background: rgba(8, 7, 16, 0.45);
+  color: #f5f0d7;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 14px rgba(213, 209, 122, 0.2);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+
+  &:hover {
+    border-color: rgba(245, 240, 215, 0.9);
+    background: rgba(8, 7, 16, 0.68);
+    box-shadow: 0 0 20px rgba(213, 209, 122, 0.38);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #d5d17a;
+    outline-offset: 3px;
+  }
+}
