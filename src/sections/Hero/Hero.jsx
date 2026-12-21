@@ -25,13 +25,13 @@ const hotspots = [
     id: "store",
     className: "store",
     label: "Tienda",
-    href: "https://www.instagram.com/reel/DbMjr8PvABV/?fqnt=MW5wc3R2MWVhOWltdQ==",
+    href: "https://www.instagram.com/reel/DgVr1ZbO489/?jplx=MXg4ZDd4enBkbWRxYw==",
   },
   {
     id: "street",
     className: "street",
     label: "Calle",
-    href: "https://www.instagram.com/reel/DgVr1ZbO489/?jplx=MXg4ZDd4enBkbWRxYw==",
+    href: "https://www.instagram.com/reel/DbMjr8PvABV/?fqnt=MW5wc3R2MWVhOWltdQ%3D%3D",
   },
   {
     id: "garbage-truck",

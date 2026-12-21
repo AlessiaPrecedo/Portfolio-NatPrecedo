@@ -1,0 +1,66 @@
+.about-intro {
+  position: relative;
+  min-height: 75vh;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background: #17102f;
+  color: #f0ede2;
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+  }
+
+  &__eyebrow {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: #d5d17a;
+    letter-spacing: 4px;
+    font-size: 0.8rem;
+  }
+
+  h2 {
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    line-height: 1;
+    margin-bottom: 30px;
+
+    span {
+      display: block;
+      color: #b9a1ff;
+    }
+  }
+
+  &__description {
+    max-width: 550px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+  }
+
+  &__signature {
+    display: block;
+    margin-top: 30px;
+    color: #d5d17a;
+    font-size: 1.2rem;
+  }
+
+  &__decoration {
+    position: absolute;
+    right: 8%;
+    bottom: 15%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    color: #b9a1ff;
+    transform: rotate(-12deg);
+
+    span:last-child {
+      font-size: 3rem;
+    }
+  }
+}
