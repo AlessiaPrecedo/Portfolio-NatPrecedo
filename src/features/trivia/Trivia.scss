@@ -1,0 +1,134 @@
+.trivia {
+  padding: 70px 8%;
+  background: #17102f;
+  color: #f0ede2;
+
+  &__container {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #080710;
+    border: 1px solid #30206b;
+    border-radius: 24px;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #b9a1ff;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+  }
+
+  &__progress {
+    height: 6px;
+    background: #30206b;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 35px;
+
+    div {
+      height: 100%;
+      background: #b9a1ff;
+      transition: width 0.3s ease;
+    }
+  }
+
+  h2 {
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+    margin-bottom: 30px;
+  }
+
+  &__options {
+    display: grid;
+    gap: 12px;
+
+    button {
+      padding: 16px 20px;
+      text-align: left;
+      color: #f0ede2;
+      background: #17102f;
+      border: 1px solid #30206b;
+      border-radius: 12px;
+      cursor: pointer;
+      transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+
+      &:hover:not(:disabled) {
+        border-color: #b9a1ff;
+        background: #24184a;
+      }
+
+      &:disabled {
+        cursor: default;
+      }
+
+      &.correct {
+        background: #193d2c;
+        border-color: #54c78b;
+      }
+
+      &.incorrect {
+        background: #48202b;
+        border-color: #e36b7d;
+      }
+    }
+  }
+
+  &__next,
+  &__result button {
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #b9a1ff;
+    color: #080710;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover {
+      background: #d0c1ff;
+    }
+  }
+
+  &__result {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 50px 30px;
+    text-align: center;
+    background: #080710;
+    border: 1px solid #30206b;
+    border-radius: 24px;
+
+    > span {
+      color: #b9a1ff;
+      letter-spacing: 3px;
+      font-size: 0.8rem;
+    }
+
+    h2 {
+      margin: 20px 0;
+    }
+
+    p {
+      color: #aaa4bd;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .trivia {
+    padding: 40px 5%;
+
+    &__container {
+      padding: 25px 18px;
+    }
+
+    &__options button {
+      padding: 14px;
+    }
+  }
+}
